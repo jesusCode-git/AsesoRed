@@ -1,0 +1,1 @@
+<h1>Nosotros</h1><p>Somos una empresa dedicada a la tecnología.</p>
